@@ -1,0 +1,10 @@
+{
+  "name": "sdc-furniture-canteen",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix furniture-website-main/frontend",
+    "dev": "npm run dev --prefix furniture-website-main/frontend",
+    "start": "npm start --prefix furniture-website-main/backend"
+  }
+}

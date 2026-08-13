@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build --prefix furniture-website-main/frontend",
+  "outputDirectory": "furniture-website-main/frontend/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
